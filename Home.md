@@ -31,7 +31,7 @@
 * <img width="32" alt="Screenshot 2023-11-03 at 1 10 48 AM" src="https://github.com/BIG-RAT/jamfcpr/assets/22251543/abf9dd1b-47b0-40a6-81ce-b2a4ae052b5d"> - Access credentials stored for a particular server
 
 
-Download the beta:
+Download the beta: [jamfcpr_v4.0.1-b3.zip](https://github.com/BIG-RAT/jamfcpr/releases/download/4.0.1-b3/jamfcpr_v4.0.1-b3.zip)
 
 
 
