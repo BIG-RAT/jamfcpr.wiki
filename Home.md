@@ -6,10 +6,10 @@
 * Updated UI
 <img width="840" alt="Screenshot 2023-11-03 at 12 43 34 AM" src="https://github.com/BIG-RAT/jamfcpr/assets/22251543/be9bb05d-929d-4aac-b88a-a67b41a5b9a5">
 
-* <img width="32" alt="Screenshot 2023-11-03 at 12 46 01 AM" src="https://github.com/BIG-RAT/jamfcpr/assets/22251543/d46145d8-1172-44fa-a14c-6b7571bf3575"> - Add a server as a source or destination.
-<img width="32" alt="Screenshot 2023-11-03 at 12 46 35 AM" src="https://github.com/BIG-RAT/jamfcpr/assets/22251543/55870800-ae70-47dd-b8fc-de394208a8dd"> - Add a folder as a source.  Adding a folder as a destination is planned.  Packages will download to ~/Downloads/jamfcpr if either 'Save' or 'Save Only' is selected for 'Options'.
-* <img width="32" alt="Screenshot 2023-11-03 at 12 46 52 AM" src="https://github.com/BIG-RAT/jamfcpr/assets/22251543/06d8f88f-b3e7-45a9-8416-bd868893cdf8"> - Modify display name or change username/password/API client/secret for the current source/destination.
-* <img width="32" alt="Screenshot 2023-11-03 at 12 47 07 AM" src="https://github.com/BIG-RAT/jamfcpr/assets/22251543/1466f716-3c0d-4b00-8d1c-4dfef60e5d1c"> - Delete the currently selected source/destination.  Note, this will be deleted from both source/destination lists.
+* <img width="32" alt="Screenshot 2023-11-03 at 12 46 01 AM" src="https://github.com/BIG-RAT/jamfcpr/assets/22251543/d46145d8-1172-44fa-a14c-6b7571bf3575"> - Add a server as a source or destination.<br>
+<img width="32" alt="Screenshot 2023-11-03 at 12 46 35 AM" src="https://github.com/BIG-RAT/jamfcpr/assets/22251543/55870800-ae70-47dd-b8fc-de394208a8dd"> - Add a folder as a source.  Adding a folder as a destination is planned.  Packages will download to ~/Downloads/jamfcpr if either 'Save' or 'Save Only' is selected for 'Options'.<br>
+* <img width="32" alt="Screenshot 2023-11-03 at 12 46 52 AM" src="https://github.com/BIG-RAT/jamfcpr/assets/22251543/06d8f88f-b3e7-45a9-8416-bd868893cdf8"> - Modify display name or change username/password/API client/secret for the current source/destination.<br>
+* <img width="32" alt="Screenshot 2023-11-03 at 12 47 07 AM" src="https://github.com/BIG-RAT/jamfcpr/assets/22251543/1466f716-3c0d-4b00-8d1c-4dfef60e5d1c"> - Delete the currently selected source/destination.  Note, this will be deleted from both source/destination lists.<br>
 
 * Support for using API Client:
 <img width="611" alt="Screenshot 2023-11-03 at 1 06 14 AM" src="https://github.com/BIG-RAT/jamfcpr/assets/22251543/bab86f8d-e744-4807-b788-fa92b0fd5d11">
