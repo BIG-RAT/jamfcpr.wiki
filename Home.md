@@ -1,0 +1,42 @@
+![icon_128x128](https://github.com/BIG-RAT/jamfcpr/assets/22251543/bf3ef58a-801a-4c1a-aad2-59593ff6c8bc)
+
+# Jamf CPR (Cloud Package Replicator) for JCDS2
+* Update will not be compatible with JCDS1.  
+* Ability to automatically mount local distribution points is no longer possible.  If manually mounted they can be used as a source.
+* Updated UI
+<img width="840" alt="Screenshot 2023-11-03 at 12 43 34 AM" src="https://github.com/BIG-RAT/jamfcpr/assets/22251543/be9bb05d-929d-4aac-b88a-a67b41a5b9a5">
+
+* <img width="32" alt="Screenshot 2023-11-03 at 12 46 01 AM" src="https://github.com/BIG-RAT/jamfcpr/assets/22251543/d46145d8-1172-44fa-a14c-6b7571bf3575"> - Add a server as a source or destination.
+<img width="32" alt="Screenshot 2023-11-03 at 12 46 35 AM" src="https://github.com/BIG-RAT/jamfcpr/assets/22251543/55870800-ae70-47dd-b8fc-de394208a8dd"> - Add a folder as a source.  Adding a folder as a destination is planned.  Packages will download to ~/Downloads/jamfcpr if either 'Save' or 'Save Only' is selected for 'Options'.
+* <img width="32" alt="Screenshot 2023-11-03 at 12 46 52 AM" src="https://github.com/BIG-RAT/jamfcpr/assets/22251543/06d8f88f-b3e7-45a9-8416-bd868893cdf8"> - Modify display name or change username/password/API client/secret for the current source/destination.
+* <img width="32" alt="Screenshot 2023-11-03 at 12 47 07 AM" src="https://github.com/BIG-RAT/jamfcpr/assets/22251543/1466f716-3c0d-4b00-8d1c-4dfef60e5d1c"> - Delete the currently selected source/destination.  Note, this will be deleted from both source/destination lists.
+
+* Support for using API Client:
+<img width="611" alt="Screenshot 2023-11-03 at 1 06 14 AM" src="https://github.com/BIG-RAT/jamfcpr/assets/22251543/bab86f8d-e744-4807-b788-fa92b0fd5d11">
+
+## Suggested permissions for the API client:
+* > Create Packages
+* > Read Packages
+* > Update Packages
+* > Delete Packages
+* > Jamf Packages Action
+* > Read Cloud Services Settings
+* > Create Jamf Content Distribution Server Files
+* > Read Jamf Content Distribution Server Files
+* > Delete Jamf Content Distribution Server Files
+* > Read Cloud Distribution Point
+* > Update Cloud Distribution Point
+* > Read Distribution Points
+
+* <img width="32" alt="Screenshot 2023-11-03 at 1 10 48 AM" src="https://github.com/BIG-RAT/jamfcpr/assets/22251543/abf9dd1b-47b0-40a6-81ce-b2a4ae052b5d"> - Access credentials stored for a particular server
+
+
+Download the beta:
+
+
+
+
+
+
+
+
