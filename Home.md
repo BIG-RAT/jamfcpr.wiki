@@ -4,7 +4,7 @@
 * Update will not be compatible with JCDS1.  
 * Ability to automatically mount local distribution points is no longer possible.  If manually mounted they can be used as a source.
 * Updated UI
-<img width="840" alt="Screenshot 2023-11-03 at 12 43 34 AM" src="https://github.com/BIG-RAT/jamfcpr/assets/22251543/be9bb05d-929d-4aac-b88a-a67b41a5b9a5">
+<img width="840" alt="Screenshot 2023-11-08 at 1 19 31 PM" src="https://github.com/BIG-RAT/jamfcpr/assets/22251543/4a41d059-b818-4b26-8502-34ce47e729e2">
 
 * <img width="32" alt="Screenshot 2023-11-03 at 12 46 01 AM" src="https://github.com/BIG-RAT/jamfcpr/assets/22251543/d46145d8-1172-44fa-a14c-6b7571bf3575"> - Add a server as a source or destination.<br>
 * <img width="32" alt="Screenshot 2023-11-03 at 12 46 35 AM" src="https://github.com/BIG-RAT/jamfcpr/assets/22251543/55870800-ae70-47dd-b8fc-de394208a8dd"> - Add a folder as a source.  Adding a folder as a destination is planned.  Packages will download to ~/Downloads/jamfcpr if either 'Save' or 'Save Only' is selected for 'Options'.<br>
@@ -31,7 +31,7 @@
 * <img width="32" alt="Screenshot 2023-11-03 at 1 10 48 AM" src="https://github.com/BIG-RAT/jamfcpr/assets/22251543/abf9dd1b-47b0-40a6-81ce-b2a4ae052b5d"> - Access credentials stored for a particular server
 
 
-Download the beta: [jamfcpr_v4.0.1-b3.zip](https://github.com/BIG-RAT/jamfcpr/releases/download/4.0.1-b3/jamfcpr_v4.0.1-b3.zip)
+Download the beta: [jamfcpr_v4.0.1-b4.zip](https://github.com/BIG-RAT/jamfcpr/releases/download/4.0.1-b3/jamfcpr_v4.0.1-b4.zip)
 
 
 
