@@ -2,7 +2,7 @@
 
 # Jamf CPR (Cloud Package Replicator) for JCDS2
 * Update will not be compatible with JCDS1.  
-* Ability to automatically mount local distribution points is no longer possible.  If manually mounted they can be used as a source.
+* Ability to automatically mount local distribution points is no longer possible.  If manually mounted they can be used as a source or destination.
 * Updated UI
 <img width="840" alt="Screenshot 2023-11-10 at 4 25 29 PM" src="https://github.com/BIG-RAT/jamfcpr/assets/22251543/8c13c817-2fcf-4cb0-b675-1e4c428dbbdb">
 
