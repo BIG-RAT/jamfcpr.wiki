@@ -32,7 +32,20 @@
 * <img width="32" alt="Screenshot 2023-11-03 at 1 10 48 AM" src="https://github.com/BIG-RAT/jamfcpr/assets/22251543/abf9dd1b-47b0-40a6-81ce-b2a4ae052b5d"> - Access credentials stored for a particular server
 
 
-Download the beta: [jamfcpr_v4.0.1-b5.zip](https://github.com/BIG-RAT/jamfcpr/releases/download/v4.0.1-b5/jamfcpr_v4.0.1-b5.zip)
+Replication from the command line is available with the following switches:
+* -source: Switch is required.  URL of the source.  URL can be either a Jamf Pro server (https://your.jamfcloud.server) or a directory path.
+* -sourceUser: Only required if there are multiple credentials (usernames) stored for the source.
+* -destination: Switch is required.  URL of the destination.  URL can be either a Jamf Pro server (https://your.jamfcloud.server) or a directory path.
+* -destinationUser: Only required if there are multiple credentials (usernames) stored for the destination.
+* -syncOption: Available options are "Force Sync", "Save", and "Save Only"
+
+Credentials must be saved in the keychain (using the app) and at least one file must be replicated to/from a directory before command line replication will work.  By default only packages that need to be updated will replicate.
+
+Example (that forces all packages to replicate):<br>
+```/Applications/jamfcpr.app/Contents/MacOS/jamfcpr -source https://<dev>.jamfcloud.com -sourceUser jpdevadmin -destination https://<prod>.jamfcloud.com -destinationUser jpprodadmin -syncOption "Force Sync"```
+
+
+Download the beta: [jamfcpr_v4.0.2-b1.zip](https://github.com/BIG-RAT/jamfcpr/releases/download/v4.0.2-b1/jamfcpr_v4.0.2-b1.zip)
 
 
 
