@@ -44,13 +44,3 @@ Credentials must be saved in the keychain (using the app) and at least one file 
 Example (that forces all packages to replicate):<br>
 ```/Applications/jamfcpr.app/Contents/MacOS/jamfcpr -source https://<dev>.jamfcloud.com -sourceUser jpdevadmin -destination https://<prod>.jamfcloud.com -destinationUser jpprodadmin -syncOption "Force Sync"```
 
-
-Download the beta: [jamfcpr_v4.0.2-b1.zip](https://github.com/BIG-RAT/jamfcpr/releases/download/v4.0.2-b1/jamfcpr_v4.0.2-b1.zip)
-
-
-
-
-
-
-
-
