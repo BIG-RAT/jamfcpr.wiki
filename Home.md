@@ -3,7 +3,7 @@
 # Jamf CPR (Cloud Package Replicator) for JCDS2
 * Update is not compatible with JCDS1.  
   
-<img width="840" alt="Screenshot 2023-11-10 at 4 25 29 PM" src="https://github.com/BIG-RAT/jamfcpr/assets/22251543/8c13c817-2fcf-4cb0-b675-1e4c428dbbdb">
+<img width="840" alt="282186321-8c13c817-2fcf-4cb0-b675-1e4c428dbbdb" src="https://github.com/BIG-RAT/jamfcpr/assets/22251543/810d158a-041d-4d61-9aec-bf7ae5af1b88">
 
 
 * <img width="32" alt="Screenshot 2023-11-03 at 12 46 01 AM" src="https://github.com/BIG-RAT/jamfcpr/assets/22251543/d46145d8-1172-44fa-a14c-6b7571bf3575"> - Add a server as a source or destination.<br>
