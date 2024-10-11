@@ -15,6 +15,8 @@
 <img width="611" alt="Screenshot 2023-11-03 at 1 06 14 AM" src="https://github.com/BIG-RAT/jamfcpr/assets/22251543/bab86f8d-e744-4807-b788-fa92b0fd5d11">
 
 ## Suggested permissions for the API client:
+* > Create Categories
+* > Read Categories
 * > Create Packages
 * > Read Packages
 * > Update Packages
