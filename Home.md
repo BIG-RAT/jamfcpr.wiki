@@ -5,6 +5,9 @@
 ![jamfCPR](https://github.com/BIG-RAT/jamfcpr/blob/main/images/jamfcpr.png)
 
 * ![repositories](https://github.com/BIG-RAT/jamfcpr/blob/main/images/manageRepos.png) - Manage the list of package repositories (local folders, file shares, S3 buckets, and JCDSs)<br><br>
+File share distribution points will be listed as available source/destination as \<sharepoint name> (\<Jamf Pro display name>). For example:<br>
+![repositories](https://github.com/BIG-RAT/jamfcpr/blob/main/images/repositories.png)
+
 
 
 * Support for using API Client:<br>
@@ -29,11 +32,6 @@
 * > Read Distribution Points
 
 
-File share distribution points will be listed as available source/destination as \<sharepoint name> (\<Jamf Pro display name>). For example:<br>
-<img width="330" alt="Screenshot 2024-02-07 at 8 08 08 AM" src="https://github.com/BIG-RAT/jamfcpr/assets/22251543/4592d1e0-5df3-4522-8792-7409a13def39">
-
-
-If the file share distribution points aren't showing up or the list needs updating click the edit button, <img width="32" alt="Screenshot 2023-11-03 at 12 46 52 AM" src="https://github.com/BIG-RAT/jamfcpr/assets/22251543/06d8f88f-b3e7-45a9-8416-bd868893cdf8">, and re-authenticate to the Jamf Pro server.<br>
 ***
 
 
